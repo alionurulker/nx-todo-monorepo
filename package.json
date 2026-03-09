@@ -1,0 +1,48 @@
+{
+  "name": "nx-todo-monorepo",
+  "version": "0.0.0",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "nx serve web",
+    "start:api": "nx serve api",
+    "start:all": "nx run-many --target=serve --projects=web,api --parallel=2",
+    "build": "nx build web",
+    "build:api": "nx build api",
+    "build:all": "nx run-many --target=build --all",
+    "test": "nx run-many --target=test --all",
+    "lint": "nx run-many --target=lint --all",
+    "graph": "nx graph",
+    "affected:build": "nx affected --target=build --base=main",
+    "affected:test": "nx affected --target=test --base=main"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "mongoose": "^8.0.0",
+    "tslib": "^2.3.0"
+  },
+  "devDependencies": {
+    "@nx/eslint": "^20.0.0",
+    "@nx/eslint-plugin": "^20.0.0",
+    "@nx/js": "^20.0.0",
+    "@nx/node": "^20.0.0",
+    "@nx/react": "^20.0.0",
+    "@nx/vite": "^20.0.0",
+    "@nx/web": "^20.0.0",
+    "@types/cors": "^2.8.13",
+    "@types/express": "^4.17.14",
+    "@types/node": "^20.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "eslint": "^9.8.0",
+    "nx": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "~5.6.2",
+    "vite": "^5.4.0",
+    "vite-tsconfig-paths": "^4.3.2"
+  }
+}

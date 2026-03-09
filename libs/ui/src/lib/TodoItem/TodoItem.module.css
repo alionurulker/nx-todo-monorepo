@@ -1,0 +1,108 @@
+.card {
+  background: #ffffff;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: box-shadow 0.2s, border-color 0.2s, opacity 0.2s;
+}
+
+.card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  border-color: #c7d2fe;
+}
+
+.completed {
+  opacity: 0.65;
+  background: #f8fafc;
+}
+
+.completed .title {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.checkbox {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #6366f1;
+}
+
+.checkIcon {
+  width: 22px;
+  height: 22px;
+}
+
+.emptyCircle {
+  display: block;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #d1d5db;
+  border-radius: 50%;
+  transition: border-color 0.2s;
+}
+
+.checkbox:hover .emptyCircle {
+  border-color: #6366f1;
+}
+
+.title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #111827;
+  margin: 0;
+  line-height: 1.4;
+  flex: 1;
+}
+
+/* Description */
+.description {
+  font-size: 13px;
+  color: #6b7280;
+  margin: 0;
+  padding-left: 34px;
+  line-height: 1.5;
+}
+
+/* Meta row */
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-left: 34px;
+  flex-wrap: wrap;
+}
+
+.date {
+  font-size: 11px;
+  color: #9ca3af;
+  margin-left: auto;
+}
+
+/* Actions row */
+.actions {
+  display: flex;
+  gap: 8px;
+  padding-left: 34px;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.card:hover .actions {
+  opacity: 1;
+}

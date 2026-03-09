@@ -1,0 +1,15 @@
+{
+  "name": "data-access",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "sourceRoot": "libs/data-access/src",
+  "tags": ["type:data-access", "scope:shared", "platform:web"],
+  "targets": {
+    "lint": {
+      "executor": "@nx/eslint:lint",
+      "options": {
+        "lintFilePatterns": ["libs/data-access/**/*.{ts,tsx}"]
+      }
+    }
+  }
+}
